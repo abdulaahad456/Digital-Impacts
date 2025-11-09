@@ -1,0 +1,114 @@
+.footer {
+  background-color: rgb(7, 150, 214);
+  color: aliceblue;
+  margin-top: 100px;
+  padding-bottom: 100px;
+}
+
+.footer1 {
+  display: flex;
+  font-size: 20px;
+  gap: 300px;
+  margin-left: 200px;
+  align-items: center;
+}
+
+.company {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  font-size: 17px;
+}
+
+.resource{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  font-size: 17px;
+  line-height: 5px;
+}
+.p39 {
+  color: black;
+  font-weight: bold;
+}
+
+.btn7 {
+  border: 1px white solid;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  color: aliceblue;
+  background-color: transparent;
+  padding: 5px 95px 5px 95px;
+}
+
+.btn8 {
+  border: 1px white solid;
+  border-radius: 80px;
+  font-size: 20px;
+  font-weight: bold;
+  color: aliceblue;
+  background-color: transparent;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 1px;
+  padding-top: 1px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 7px;
+}
+
+.flags {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1200px;
+  padding-left: 200px;
+  padding-top: 10px;
+}
+
+.us {
+  width: 100px;
+  height: 100px;
+  padding-bottom: 20px;
+}
+
+.usa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+}
+
+.uk {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.can {
+  width: 130px;
+  height: 130px;
+  padding-bottom: 20px;
+}
+.p40{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 30px;
+}
+.hr1{
+  padding-right: 100px;
+  background-color: white;
+  border: none;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
